@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RageMP Speedometer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="./RageMP Speedometer_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+  <!-- STATUS BOX DI ATAS -->
+
+
+  <!-- PANEL UTAMA -->
+  <div class="main-panel">
+    
+    <!-- GAUGES -->
+    <div class="gauges-container">
+      <div class="gauge speed">
+        <div class="gauge-circle">
+
+          <div class="gauge-needle" id="speedNeedle" style="transform: translate(-50%, -100%) rotate(24deg);"></div>
+          <div class="gauge-marks glow" id="speedMarks"><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-120deg) translateY(-78px);"></div>
+          <div class="gauge-center"></div>
+          <div class="gear-box2 glow" id="speedValue">0 KM/H</div>
+          <div class="gauge-label glow">SPEED</div>
+          
+          <div class="indicators-container inside-gauge">
+            <div class="indicator" id="leftIndicator">◀</div>
+            <div class="indicator" id="rightIndicator">▶</div>
+          </div>
+        </div>
+        <div class="bars-container vertical-bars">
+          <div class="bar-label">⛽</div>
+          <div class="bar-fill fuel-bar" id="fuelBar"></div>
+          <div class="bar-value" id="fuelValue">0%</div>
+
+          <div class="bar-label2">🚗</div>
+            <div class="bar-fill health-bar" id="healthBar"></div>
+          <div class="bar-value2" id="healthValue">0%</div>
+        </div>
+
+
+      <div class="status-box">
+      <div class="status-item">
+        <div class="status-icon engine-on" id="engineIcon">⚡</div>
+        
+      </div>
+      <div class="status-item">
+        <div class="status-icon seatbelt-on" id="seatbeltIcon">🔒</div>
+        
+      </div>
+      <div class="status-item">
+        <div class="status-icon lights-on" id="lightsIcon">💡</div>
+      
+      </div>
+      </div>
+      </div>
+
+      <div class="gauge rpm">
+        <div class="gauge-circle2">
+          <div class="gauge-marks glow" id="rpmMarks"><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-120deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-120deg) translateY(-50px) rotate(120deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">1</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-98.1818deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-98.1818deg) translateY(-50px) rotate(98.1818deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">2</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-76.3636deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-76.3636deg) translateY(-50px) rotate(76.3636deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">3</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-54.5455deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-54.5455deg) translateY(-50px) rotate(54.5455deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">4</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-32.7273deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-32.7273deg) translateY(-50px) rotate(32.7273deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">5</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(-10.9091deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(-10.9091deg) translateY(-50px) rotate(10.9091deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">6</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(10.9091deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(10.9091deg) translateY(-50px) rotate(-10.9091deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">7</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(32.7273deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(32.7273deg) translateY(-50px) rotate(-32.7273deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">8</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(54.5455deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(54.5455deg) translateY(-50px) rotate(-54.5455deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">9</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(76.3636deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(76.3636deg) translateY(-50px) rotate(-76.3636deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">10</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(98.1818deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(98.1818deg) translateY(-50px) rotate(-98.1818deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">11</div><div class="gauge-mark" style="left: 50%; bottom: 50%; transform: translate(-50%, 50%) rotate(120deg) translateY(-38px);"></div><div style="position: absolute; left: 50%; bottom: 50%; transform: rotate(120deg) translateY(-50px) rotate(-120deg) translateX(-50%); font-size: 8px; color: #ec0505; text-align: center; width: 14px;">12</div></div>
+          <div class="gauge-needle" id="rpmNeedle" data-last="0.4" style="transform: translate(-50%, -100%) rotate(-24deg);"></div>
+          <div class="gauge-center"></div>
+          <div class="gear-box glow" id="gearDisplay">3</div>
+          <div class="gauge-label glow">RPM</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FUEL & HEALTH -->
+    
+  </div>
+
+  <script src="jscript.js"></script>
+
+
+
+</body></html>
